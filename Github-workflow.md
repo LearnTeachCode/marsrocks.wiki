@@ -76,7 +76,7 @@ push master branch to github.
 
 ```
 git push origin master
-``
+```
 
 #### step 6
 
