@@ -12,25 +12,32 @@
 
 ## Mac users
 
-1. Install Homebrew to simplify installing packages.
+1) Install Homebrew to simplify installing packages.
 
 [Homebrew](http://brew.sh/)
 
-2. Install python 2.7.x using homebrew. Homebrew's python comes with pip.
-
+2) Install python 2.7.x using homebrew.
 ```
 $ brew install python
 ```
 
-3. install postgres database
+3) install postgres database
 
 ```
-brew install postgres
+$ brew install postgres
+```
+
+4) install python packages
+
+```
+$ pip install <package name>
 ```
 
 ## Windows users
 
-...
+option 1. Sign up for [Cloud9](https://c9.io/), an online development environment. 
+
+option 2. setup a virtual environment.
 
 ## basic python commands
 
@@ -52,5 +59,4 @@ create database
 ```
 $ createdb <db_name>
 ```
-
 
