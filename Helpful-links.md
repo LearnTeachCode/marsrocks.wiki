@@ -1,0 +1,2 @@
+- intro to [Flask tutorial] (http://www.sitepoint.com/flask-masses/)
+- in depth Flask tutorials  [TutsPlus](http://code.tutsplus.com/series/creating-a-web-app-from-scratch-using-python-flask-and-mysql--cms-827), [Real Python](https://realpython.com/blog/python/flask-by-example-part-1-project-setup/), [Flask tutorial](http://flask.pocoo.org/docs/0.10/tutorial/#tutorial)
