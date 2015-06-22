@@ -6,9 +6,15 @@
 
 [Sublime](http://www.sublimetext.com/)
 
+## Mac. Install Homebrew to simplify installing packages.
+
+[Homebrew](http://brew.sh/)
+
 ## install python
 
-Mac install python 2.7.x
+Install python 2.7.x
+
+Mac. Homebrew's python comes with pip.
 ```
 $ brew install python
 ```
