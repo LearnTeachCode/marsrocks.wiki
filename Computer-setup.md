@@ -13,7 +13,7 @@ Mac install python 2.7.x
 $ brew install python
 ```
 
-### basic python commands
+#### basic python commands
 
 python version
 
@@ -27,7 +27,7 @@ location of python
 $ which python
 ```
 
-## install postgres
+## install postgres database
 
 Mac
 
@@ -35,14 +35,14 @@ Mac
 brew install postgres
 ```
 
-### basic postgress commands
+#### basic postgress commands
 
 create database
 ```
 $ createdb <db_name>
 ```
 
-## setup ssh keys
+## setup ssh keys for Github
 
 [Github ssh](https://help.github.com/articles/generating-ssh-keys/)
 
