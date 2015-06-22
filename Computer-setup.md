@@ -18,7 +18,7 @@ For those who are weary of using the command line for git, you can use the  gith
 
 ## basic requirements
 
-python 2.7.x, postgres, Flask, git.
+python 2.7.x, postgres, Flask.
 
 ### Mac users
 
