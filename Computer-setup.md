@@ -6,6 +6,12 @@
 
 [Sublime](http://www.sublimetext.com/)
 
+## install git
+
+[Download git](http://git-scm.com/)
+
+For those who are weary of using the command line for git, you can use the  github app. [Mac](https://mac.github.com/) [Windows](https://windows.github.com/)
+
 ## setup ssh keys for Github
 
 [Github ssh](https://help.github.com/articles/generating-ssh-keys/)
