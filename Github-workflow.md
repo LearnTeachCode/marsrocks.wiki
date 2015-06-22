@@ -3,9 +3,9 @@
 prefix branch names with a label (feature, fix, chore).
 
 ```
-feature/home-page
+feature/add-home-page
 
-fix/upload-photo
+fix/upload-photo-not-working
 ```
 
 ## Workflow
