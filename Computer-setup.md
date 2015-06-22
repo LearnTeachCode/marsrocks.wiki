@@ -6,20 +6,33 @@
 
 [Sublime](http://www.sublimetext.com/)
 
-## Mac. Install Homebrew to simplify installing packages.
+## setup ssh keys for Github
+
+[Github ssh](https://help.github.com/articles/generating-ssh-keys/)
+
+## Mac users
+
+1. Install Homebrew to simplify installing packages.
 
 [Homebrew](http://brew.sh/)
 
-## install python
+2. Install python 2.7.x using homebrew. Homebrew's python comes with pip.
 
-Install python 2.7.x
-
-Mac. Homebrew's python comes with pip.
 ```
 $ brew install python
 ```
 
-#### basic python commands
+3. install postgres database
+
+```
+brew install postgres
+```
+
+## Windows users
+
+...
+
+## basic python commands
 
 python version
 
@@ -33,22 +46,11 @@ location of python
 $ which python
 ```
 
-## install postgres database
-
-Mac
-
-```
-brew install postgres
-```
-
-#### basic postgress commands
+## basic postgress commands
 
 create database
 ```
 $ createdb <db_name>
 ```
 
-## setup ssh keys for Github
-
-[Github ssh](https://help.github.com/articles/generating-ssh-keys/)
 
