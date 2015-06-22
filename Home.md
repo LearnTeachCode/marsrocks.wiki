@@ -6,5 +6,5 @@ NASA Mars rovers have taken tons of photos and NASA needs help from the public l
 
 [More details and links to NASA resources](https://spaceappspasadena.hackpad.com/Data-Treasure-Hunting-qpCBeccX44q)
 
-[Mars Rocks live site](https://marsrocks-prod.herokuapp.com/)
+[Mars Rocks live site](https://marsrocks.herokuapp.com/)
 
