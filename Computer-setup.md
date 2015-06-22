@@ -12,7 +12,7 @@
 
 ## basic requirements
 
-python 2.7.x, postgres, Flask.
+python 2.7.x, postgres, Flask, git.
 
 ### Mac users
 
