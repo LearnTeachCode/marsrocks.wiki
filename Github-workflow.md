@@ -25,7 +25,7 @@ git checkout -b feature/add-home-page
 
 #### step 2
 
-After your finish the work, push your branch to github.
+After your finish the work, commit the changes, and push your branch to github.
 
 ```
 git push -u origin feature/add-home-page
