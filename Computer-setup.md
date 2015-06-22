@@ -10,13 +10,17 @@
 
 [Github ssh](https://help.github.com/articles/generating-ssh-keys/)
 
-## Mac users
+## basic requirements
+
+python 2.7.x, postgres, Flask.
+
+### Mac users
 
 1) Install Homebrew to simplify installing packages.
 
 [Homebrew](http://brew.sh/)
 
-2) Install python 2.7.x using homebrew.
+2) Install python 
 ```
 $ brew install python
 ```
@@ -33,7 +37,7 @@ $ brew install postgres
 $ pip install <package name>
 ```
 
-## Windows users
+#### Windows users
 
 option 1. Sign up for [Cloud9](https://c9.io/), an online development environment. 
 
