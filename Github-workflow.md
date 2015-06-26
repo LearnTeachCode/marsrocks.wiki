@@ -25,7 +25,17 @@ git checkout -b feature/add-home-page
 
 #### step 2
 
-After your finish the work, commit the changes, and push your branch to github.
+Make changes, commit the changes.
+
+```
+git add path/to/file
+
+git commit -m 'your commit message'
+```
+
+`git add .` is a shortcut to add all the changed files at once.
+
+When you are done,  push your branch to github.
 
 ```
 git push -u origin feature/add-home-page
@@ -41,13 +51,13 @@ Make a pull request so that someone else can look over your code.
 
 [Instructions for pull request](https://help.github.com/articles/using-pull-requests/)
 
-If the reviewer has some suggestions, make the changes on your local machine, push up the changes to github. Repeat until the reviewers give your code the thumbs up :+1: 
+If the reviewer has some suggestions, make the changes on your local machine, push up the changes to github. Repeat the process of making changes and pushing the changes to github until the reviewers give your code the thumbs up (:+1 :) :+1:   
 
 #### step 4
 
 After your code is approved, merge your branch to the master branch.
 
-Download the latest master branch from github
+Switch to master branch, and pull the latest master branch from github
 
 ```
 git checkout master
@@ -58,13 +68,13 @@ git pull origin master
 Merge your branch into master.
 
 ```
-git merge feature/add-home-page
+git merge --no-ff feature/add-home-page
 ```
 
-If you have any merge conflicts, manually fix them. After the fix the files, commit the changes.
+If you have any merge conflicts, manually fix them. After you fix the files, commit the changes.
 
 ```
-git add <files>
+git add .
 
 git commit 
 
