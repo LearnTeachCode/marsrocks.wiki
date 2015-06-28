@@ -3,3 +3,4 @@
 - intro to [Markdown](https://help.github.com/articles/markdown-basics/), the markup language used on github.
 - Data visualization with python [cheatsheet](http://www.analyticsvidhya.com/blog/2015/06/data-visualization-in-python-cheat-sheet/), [9 tools](http://www.analyticsvidhya.com/blog/2015/05/data-visualization-python/)
 - python image detection. [pyimagesearch](http://www.pyimagesearch.com/)
+- [visual summary of git terms](https://twitter.com/cthydng/status/575483540202106880)
