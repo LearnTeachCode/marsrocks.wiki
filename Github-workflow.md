@@ -132,7 +132,7 @@ e. you should see a green 'merge pull request' button. Follow the steps for opti
 
 #### step 6
 
-delete the new branch from github
+After you merge your branch into master, delete the new branch from github
 
 On you pull request, you should see "Pull request successfully merged and closed" and "Delete branch" button.
 
