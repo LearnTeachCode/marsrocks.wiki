@@ -66,7 +66,7 @@ git pull origin master
 Merge your branch into master.
 
 ```
-git merge --no-ff feature/add-home-page
+git merge --no-ff add-home-page
 ```
 
 If you have any merge conflicts, manually fix them. After you fix the files, commit the changes.
