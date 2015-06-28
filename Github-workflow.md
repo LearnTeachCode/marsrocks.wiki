@@ -91,6 +91,7 @@ On the pull request page you should either see   'Merge pull request' button  or
 option 1) green 'Merge pull request' button on the pull request page 
 
 a. press that button to merge your changes to master
+
 b. update your master branch
 
 ```
