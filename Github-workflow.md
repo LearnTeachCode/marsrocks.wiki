@@ -23,7 +23,7 @@ git checkout -b add-home-page
 Make changes, commit the changes. Try to make your commit message be descriptive so other people know what you did.
 
 ```
-git add path/to/file
+git add <path/to/file>
 
 git commit -m 'your commit message'
 ```
@@ -118,7 +118,7 @@ c. fix any conflicts and commit the changes
 ```
 git add <files>
 
-git commit -m '<commit message>'
+git commit -m 'commit message'
 ```
 
 d. push revised branch to github
