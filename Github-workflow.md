@@ -1,12 +1,3 @@
-## Naming conventions
-
-prefix branch names with a label (feature, fix, chore).
-
-```
-feature/add-home-page
-
-fix/upload-photo-not-working
-```
 
 ## Workflow
 
@@ -16,8 +7,10 @@ Goal is to always keep the master branch functional. You can break stuff in your
 
 Whenever you work on something, create a new branch. 
 
+In this demo, the branch is named 'add-home-page'
+
 ```
-git checkout -b feature/add-home-page
+git checkout -b add-home-page
 
 ```
 
@@ -25,7 +18,7 @@ git checkout -b feature/add-home-page
 
 #### step 2
 
-Make changes, commit the changes.
+Make changes, commit the changes. Try to make your commit message be descriptive so other people know what you did.
 
 ```
 git add path/to/file
@@ -38,7 +31,7 @@ git commit -m 'your commit message'
 When you are done,  push your branch to github.
 
 ```
-git push -u origin feature/add-home-page
+git push -u origin add-home-page
 ```
 
 The first time you push a new branch use `git push -u origin <branch name>`.  
@@ -51,11 +44,14 @@ Make a pull request so that someone else can look over your code.
 
 [Instructions for pull request](https://help.github.com/articles/using-pull-requests/)
 
-If the reviewer has some suggestions, make the changes on your local machine, push up the changes to github. Repeat the process of making changes and pushing the changes to github until the reviewers give your code the thumbs up (:+1 :) :+1:   
+If the reviewer has some suggestions, make the changes on your local machine, commit, and push up the changes to github. Repeat the process of making changes and pushing the changes to github until the reviewers give your code the thumbs up (:+1 :) :+1:   
 
 #### step 4
 
 After your code is approved, merge your branch to the master branch.
+
+
+##### merge using the command line
 
 Switch to master branch, and pull the latest master branch from github
 
@@ -80,13 +76,56 @@ git commit
 
 ``` 
 
-#### step 5
-
 push master branch to github.
 
 ```
 git push origin master
 ```
+
+##### merge using github
+
+On the pull request page you should either see   'Merge pull request' button  or a message saying "We can’t automatically merge this pull request".
+
+option 1) green 'Merge pull request' button on the pull request page 
+
+a. press that button to merge your changes to master
+b. update your master branch
+
+```
+git checkout master
+git pull master
+```
+
+option 2) a message saying "We can’t automatically merge this pull request"
+
+a. update your master branch
+
+```
+git checkout master
+git pull master
+```
+b. switch to your branch and   merge master into your branch 
+```
+git checkout add-home-page
+
+git merge master
+```
+
+c. fix any conflicts and commit the changes
+
+```
+git add <files>
+
+git commit -m '<commit message>'
+```
+
+d. push revised branch to github
+
+```
+git push 
+```
+
+e. you should see a green 'merge pull request' button. Follow the steps for option 1. 
 
 #### step 6
 
