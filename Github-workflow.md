@@ -1,7 +1,9 @@
 
 ## Workflow
 
-Goal is to always keep the master branch functional. You can break stuff in your branch, but don't put bad code in master.
+Goal is to always keep the master branch functional. Every time you work on something, your work should be done in a separate branch. Once your new code is working, get the code approved, and merge the code into master.
+
+You can experiment and break stuff in your branch, but don't break master.
 
 #### step 1
 
