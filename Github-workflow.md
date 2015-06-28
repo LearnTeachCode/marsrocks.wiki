@@ -86,9 +86,9 @@ git push origin master
 
 ##### merge using github
 
-On the pull request page you should either see   'Merge pull request' button  or a message saying "We can’t automatically merge this pull request".
+On the pull request page, you should either see   'Merge pull request' button  or a message saying "We can’t automatically merge this pull request".
 
-option 1) green 'Merge pull request' button on the pull request page 
+option 1) green 'Merge pull request' button  
 
 a. press that button to merge your changes to master
 
