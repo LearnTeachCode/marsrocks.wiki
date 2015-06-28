@@ -44,9 +44,9 @@ The next time you push this branch, you can just use `git push`.
 
 Make a pull request so that someone else can look over your code.
 
-[Instructions for pull request](https://help.github.com/articles/using-pull-requests/)
+[Instructions for pull request](https://help.github.com/articles/using-pull-requests/) We are using the 'Shared repository model'
 
-If the reviewer has some suggestions, make the changes on your local machine, commit, and push up the changes to github. Repeat the process of making changes and pushing the changes to github until the reviewers give your code the thumbs up (:+1 :) :+1:   
+Post in slack so that people know your code needs to be reviewed. If a reviewer has some suggestions, make the changes on your local machine, commit, and push up the changes to github. Repeat the process of making changes and pushing the changes to github until a reviewer gives your code the thumbs up (:+1 :) :+1:   
 
 #### step 4
 
