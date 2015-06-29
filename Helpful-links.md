@@ -1,8 +1,9 @@
 # Basic tutorials
-- General Assembly Dash [html, css intro](https://dash.generalassemb.ly/)
+- General Assembly [html, css intro](https://dash.generalassemb.ly/)
 - Codeschool [intro to git](https://www.codeschool.com/courses/try-git)
 - [visual summary of git terms](https://twitter.com/cthydng/status/575483540202106880)
-- intro to [Flask tutorial] (http://www.sitepoint.com/flask-masses/)
+- Code Academy [intro to python](http://www.codecademy.com/en/tracks/python)
+- Sitepoint [into Flask tutorial] (http://www.sitepoint.com/flask-masses/)
 - intro to [Markdown](https://help.github.com/articles/markdown-basics/), the markup language used on github.
 
 # Intermediate stuff
