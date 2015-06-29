@@ -2,7 +2,7 @@
 - General Assembly [html, css intro](https://dash.generalassemb.ly/)
 - Codeschool [intro to git](https://www.codeschool.com/courses/try-git)
 - Code Academy [intro to python](http://www.codecademy.com/en/tracks/python)
-- Sitepoint [into Flask tutorial] (http://www.sitepoint.com/flask-masses/)
+- Sitepoint [intro Flask tutorial] (http://www.sitepoint.com/flask-masses/)
 
 # Misc
 - [visual summary of git terms](https://twitter.com/cthydng/status/575483540202106880)
