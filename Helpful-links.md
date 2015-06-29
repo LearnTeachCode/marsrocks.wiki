@@ -45,3 +45,8 @@ Most of the resources are free unless otherwise indicated
   1. [Github](https://help.github.com/articles/markdown-basics/) (article)
 
 - [running flask on cloud9](https://www.youtube.com/watch?v=MI8YIRDeGzU) (12 minute video)
+
+- Background info for Mars Rocks project
+  1. [links to NASA resources](https://spaceappspasadena.hackpad.com/Data-Treasure-Hunting-qpCBeccX44q)
+  2. [Galaxy Zoo] (http://www.galaxyzoo.org/) (site that asks people to identify galaxies)
+  3. [Planet Four](http://www.planetfour.org/) (site that asks people to identify features on Mars)
