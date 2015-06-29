@@ -7,14 +7,14 @@ Most of the resources are free unless otherwise indicated
   2. [How web apps work](https://www.youtube.com/watch?v=RsQ1tFLwldY) (8 minute video)
 
 - html, css:
-  1. [General Assembly Dash](https://dash.generalassemb.ly/)(interactive tutorial)
+  1. [General Assembly Dash](https://dash.generalassemb.ly/) (interactive tutorial)
   2. [Code Academy](http://www.codecademy.com/tracks/web) (7 hour interactive tutorial)
   2. [HTML and CSS by Duckett ](http://www.amazon.com/HTML-CSS-Design-Build-Websites/dp/1118008189) (paid book)
 
 - git: 
   1. [Codeschool](https://www.codeschool.com/courses/try-git) (interactive tutorial)
   2. [visual summary of git terms](https://twitter.com/cthydng/status/575483540202106880)(diagram)
-  3. [Github workflow](https://github.com/LearnToCodeLA/marsrocks/wiki/Github-workflow) that our team is using
+  3. [Github workflow](https://github.com/LearnToCodeLA/marsrocks/wiki/Github-workflow) that our team is using (wiki post)
 
 - python: 
   1. [Code Academy](http://www.codecademy.com/en/tracks/python) (13 hour interactive tutorial)
