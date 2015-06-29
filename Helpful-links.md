@@ -43,4 +43,4 @@ Most of the resources are free unless otherwise indicated
 - Markdown (the markup language used on github): 
   1. [Github](https://help.github.com/articles/markdown-basics/) (article)
 
-- [running flask on cloud9](https://www.youtube.com/watch?v=MI8YIRDeGzU) (video)
+- [running flask on cloud9](https://www.youtube.com/watch?v=MI8YIRDeGzU) (12 minute video)
