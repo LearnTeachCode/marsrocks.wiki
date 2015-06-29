@@ -4,17 +4,14 @@ Most of the resources are free unless otherwise indicated
 
 ## tutorials
 - html, css: [General Assembly Dash](https://dash.generalassemb.ly/)
-- git: [Codeschool](https://www.codeschool.com/courses/try-git)
+- git: [Codeschool](https://www.codeschool.com/courses/try-git), [visual summary of git terms](https://twitter.com/cthydng/status/575483540202106880)
 - python: [Code Academy](http://www.codecademy.com/en/tracks/python)
 - Flask: [Sitepoint](http://www.sitepoint.com/flask-masses/)
+- Markdown (the markup language used on github): [Github](https://help.github.com/articles/markdown-basics/)
 
 ## books
 - python: [Learn Python the Hard Way](http://learnpythonthehardway.org/book/), [Think Python](http://greenteapress.com/thinkpython/index.html)
 - html, css: [HTML and CSS by Duckett ](http://www.amazon.com/HTML-CSS-Design-Build-Websites/dp/1118008189) (paid)
-
-# Misc
-- [visual summary of git terms](https://twitter.com/cthydng/status/575483540202106880)
-- Markdown (the markup language used on github): [Github](https://help.github.com/articles/markdown-basics/)
 
 # Intermediate stuff
 
