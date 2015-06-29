@@ -35,8 +35,8 @@ Most of the resources are free unless otherwise indicated
 - Data visualization with python: 
   1. [cheatsheet](http://www.analyticsvidhya.com/blog/2015/06/data-visualization-in-python-cheat-sheet/) (article)
   2. [9 tools for data visualization](http://www.analyticsvidhya.com/blog/2015/05/data-visualization-python/) (article)
-  3. [Data Exploration in Python](http://www.analyticsvidhya.com/blog/2015/04/comprehensive-guide-data-exploration-sas-using-python-numpy-scipy-matplotlib-pandas/)
-  4. [Data science in Python](https://www.youtube.com/watch?v=3ZWuPVWq7p4)
+  3. [Data Exploration in Python](http://www.analyticsvidhya.com/blog/2015/04/comprehensive-guide-data-exploration-sas-using-python-numpy-scipy-matplotlib-pandas/) (article)
+  4. [Data science in Python](https://www.youtube.com/watch?v=3ZWuPVWq7p4) (34 minute video)
 
 - python image detection 
   1. [pyimagesearch](http://www.pyimagesearch.com/) (paid book)
