@@ -1,9 +1,11 @@
-# Week 1 - Create static site, use Github
+# computer setup
 
-- everyone set up their development enviroment
-- everyone clone the MarsRocks repo to their local machine
-- everyone set up ssh for Github
-- everyone read the Github workflow page in the wiki
-- everyone read this intro to [Flask tutorial] (http://www.sitepoint.com/flask-masses/)
-- for those interested taking deep dive into Flask, [TutsPlus](http://code.tutsplus.com/series/creating-a-web-app-from-scratch-using-python-flask-and-mysql--cms-827), [Real Python](https://realpython.com/blog/python/flask-by-example-part-1-project-setup/), [Flask tutorial](http://flask.pocoo.org/docs/0.10/tutorial/#tutorial)
-- everyone completes their assigned static page.
+- set up development environment
+- clone the MarsRocks repo to your computer
+- set up ssh for Github
+
+# Create static site, use Github
+
+- read the Github workflow page in the wiki
+- read this intro to [Flask tutorial] (http://www.sitepoint.com/flask-masses/)
+- complete assigned static page using the Github workflow.
