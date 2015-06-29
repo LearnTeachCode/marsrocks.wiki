@@ -14,6 +14,7 @@ Most of the resources are free unless otherwise indicated
 - git: 
   1. [Codeschool](https://www.codeschool.com/courses/try-git) (interactive tutorial)
   2. [visual summary of git terms](https://twitter.com/cthydng/status/575483540202106880)(diagram)
+  3. [Github workflow](https://github.com/LearnToCodeLA/marsrocks/wiki/Github-workflow) that our team is using
 
 - python: 
   1. [Code Academy](http://www.codecademy.com/en/tracks/python) (13 hour interactive tutorial)
