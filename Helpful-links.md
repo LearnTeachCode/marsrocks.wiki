@@ -13,6 +13,7 @@ Most of the resources are free unless otherwise indicated
 
 - git: 
   1. [Codeschool](https://www.codeschool.com/courses/try-git) (interactive tutorial)
+  2. [Udacity](https://www.udacity.com/course/how-to-use-git-and-github--ud775) (video course)
   2. [visual summary of git terms](https://twitter.com/cthydng/status/575483540202106880)(diagram)
   3. [Github workflow](https://github.com/LearnToCodeLA/marsrocks/wiki/Github-workflow) that our team is using (wiki post)
 
