@@ -106,7 +106,7 @@ export APP_SETTINGS="config.DevelopmentConfig"
 
 ```
 
-## using virtualenv
+## using virtualenvwrapper
 
 list all virtual enviroments
 
