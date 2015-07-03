@@ -4,7 +4,7 @@ You need to use a text editor to edit these files. In this demo, I'm using atom,
 
 ## Easy way using autoenv
 
-Download autoenv.
+Download [autoenv](https://github.com/kennethreitz/autoenv).
 
 ```
 $ git clone git://github.com/kennethreitz/autoenv.git ~/.autoenv
@@ -35,7 +35,7 @@ export APP_SETTINGS="config.DevelopmentConfig"
 
 ## More complex way using virtualenv and virtualenvwrapper
 
-1) install virtaulenv and virtualenvwrapper
+1) install [virtaulenv](https://github.com/pypa/virtualenv) and [virtualenvwrapper](https://bitbucket.org/dhellmann/virtualenvwrapper/)
 
 ```
 $ pip install virtualenv
