@@ -1,5 +1,7 @@
 We need to set up different configurations (passwords, database names) for various environments (local machine, live site). Here are two options to do so.
 
+You need to use a text editor to edit these files. In this demo, I'm using atom, but you can use any text editor.
+
 ## Easy way using autoenv
 
 Download autoenv.
@@ -10,7 +12,7 @@ $ git clone git://github.com/kennethreitz/autoenv.git ~/.autoenv
 $ echo 'source ~/.autoenv/activate.sh' >> ~/.bashrc
 ```
 
-create .env file in your root directory.
+create .env file in the root directory of the project.
 
 ```
 $ cd <path/to/project>
@@ -24,7 +26,7 @@ open the .env file.
 $ atom .env
 ```
 
-Copy these environmental variables into .env, then save the file.
+Put environmental variables into .env, then save the file.
 
 ```
 export APP_SETTINGS="config.DevelopmentConfig"
