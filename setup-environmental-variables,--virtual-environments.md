@@ -26,7 +26,7 @@ open the .env file.
 $ atom .env
 ```
 
-Put environmental variables into .env, then save the file.
+Put environmental variables into the .env file, then save the file.
 
 ```
 export APP_SETTINGS="config.DevelopmentConfig"
@@ -56,7 +56,7 @@ Open your .bashrc file.
 $ atom ~/.bashrc
 ```
 
-Copy this stuff into .bashrc, then save the file.
+Put this stuff into the .bashrc file, then save the file.
 
 ```
 export WORKON_HOME=~/.virtualenvs
@@ -93,13 +93,13 @@ You will be automatically switched into the virtual environment and your command
 
 4) setup environmental variables
 
-open postactivate file
+open the postactivate file.
 
 ```
 (environment_name) $ atom $VIRTUAL_ENV/bin/postactivate
 ```
 
-Copy these environmental variables into postactivate, then save the file.
+Put environmental variables into the postactivate file, then save the file.
 
 ```
 export APP_SETTINGS="config.DevelopmentConfig"
