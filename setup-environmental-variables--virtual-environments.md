@@ -1,4 +1,4 @@
-We need to set up different configurations for various environments (local machine, live site, testing). Here are two options to do so.
+We need to set up different configurations (passwords, database names) for various environments (local machine, live site). Here are two options to do so.
 
 ## Easy way using autoenv
 
