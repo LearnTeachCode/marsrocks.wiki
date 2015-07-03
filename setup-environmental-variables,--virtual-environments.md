@@ -29,7 +29,7 @@ $ atom .env
 Put environmental variables into the .env file, then save the file.
 
 ```
-export APP_SETTINGS="config.DevelopmentConfig"
+export VARIABLE_NAME="value"
 
 ```
 
@@ -102,7 +102,7 @@ open the postactivate file.
 Put environmental variables into the postactivate file, then save the file.
 
 ```
-export APP_SETTINGS="config.DevelopmentConfig"
+export VARIABLE_NAME="value"
 
 ```
 
