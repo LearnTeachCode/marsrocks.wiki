@@ -1,4 +1,4 @@
-We need to set up different configurations (passwords, database names) for various environments (local machine, live site). Here are two options to do so.
+We need to set up different configurations (passwords, database names) for various environments (local machine, live site). Here are two options to set up environmental variables.
 
 You need to use a text editor to edit these files. In this demo, I'm using atom, but you can use any text editor.
 
