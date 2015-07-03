@@ -1,0 +1,143 @@
+We need to set up different configurations for various environments (local machine, live site, testing). Here are two options to do so.
+
+## Easy way using autoenv
+
+Download autoenv.
+
+```
+$ git clone git://github.com/kennethreitz/autoenv.git ~/.autoenv
+
+$ echo 'source ~/.autoenv/activate.sh' >> ~/.bashrc
+```
+
+create .env file in your root directory.
+
+```
+$ cd <path/to/project>
+
+$ touch .env
+```
+
+open the .env file.
+
+```
+$ atom .env
+```
+
+Copy these environmental variables into .env, then save the file.
+
+```
+export APP_SETTINGS="config.DevelopmentConfig"
+
+```
+
+## More complex way using virtualenv and virtualenvwrapper
+
+1) install virtaulenv and virtualenvwrapper
+
+```
+$ pip install virtualenv
+$ pip install virtualenvwrapper
+```
+
+2) setup virtualenvwrapper
+
+create directory that will contain the virtual environments
+
+```
+$mkdir ~/.virtualenvs
+```
+
+Open your .bashrc file.
+
+```
+$ atom ~/.bashrc
+```
+
+Copy this stuff into .bashrc, then save the file.
+
+```
+export WORKON_HOME=~/.virtualenvs
+source /usr/local/bin/virtualenvwrapper.sh
+```
+
+reload your shell
+
+```
+$ source .bashrc
+```
+
+3) create a virtual environment
+
+find the path to your python
+
+```
+$ which python
+/path/to/python
+```
+
+create a virtual environment. 
+
+```
+$ mkvirtualenv --python=/path/to/python <environment_name>
+
+```
+
+You will be automatically switched into the virtual environment and your command line prompt will have the name of the virtual environment.
+
+```
+(environment_name) $ 
+```
+
+4) setup environmental variables
+
+open postactivate file
+
+```
+(environment_name) $ atom $VIRTUAL_ENV/bin/postactivate
+```
+
+Copy these environmental variables into postactivate, then save the file.
+
+```
+export APP_SETTINGS="config.DevelopmentConfig"
+
+```
+
+## using virtualenv
+
+list all virtual enviroments
+
+```
+$ workon
+```
+
+activate virtual enviroments
+
+```
+$ workon < environment_name >
+```
+
+exit virtual enviroments
+
+```
+(environment_name) $ deactivate
+```
+
+copy virtual enviroments
+
+```
+$ cpvirtualenv < environment_name > < new_environment_name >
+```
+
+install packages
+
+```
+(environment_name) $ pip install <package_name>
+```
+
+list packages
+
+```
+(environment_name) $ lssitepackages
+```
