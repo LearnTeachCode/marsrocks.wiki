@@ -70,11 +70,12 @@ export WORKON_HOME=~/.virtualenvs
 source /usr/local/bin/virtualenvwrapper.sh
 ```
 
-reload your shell
+reload shell
 
 ```
-$ source .bashrc
+ source ~/.bashrc
 ```
+
 
 3) create a virtual environment
 
