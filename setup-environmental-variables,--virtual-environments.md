@@ -33,6 +33,13 @@ export VARIABLE_NAME="value"
 
 ```
 
+reload shell
+
+```
+ source ~/.bashrc
+```
+
+
 ## More complex way using virtualenv and virtualenvwrapper
 
 1) install [virtaulenv](https://github.com/pypa/virtualenv) and [virtualenvwrapper](https://bitbucket.org/dhellmann/virtualenvwrapper/)
