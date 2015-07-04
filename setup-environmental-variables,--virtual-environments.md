@@ -39,6 +39,14 @@ reload shell
  source ~/.bashrc
 ```
 
+you will see a message like
+
+```
+autoenv: This is the first time you are about to source /path/.env:
+
+autoenv: Are you sure you want to allow this? (y/N)
+```
+type y
 
 ## More complex way using virtualenv and virtualenvwrapper
 
