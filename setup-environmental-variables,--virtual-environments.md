@@ -4,15 +4,18 @@ You need to use a text editor to edit these files. In this demo, I'm using atom,
 
 ## Easy way using autoenv
 
-Download [autoenv](https://github.com/kennethreitz/autoenv).
+#### Part 1. Only do this once.
+
+1) Download [autoenv](https://github.com/kennethreitz/autoenv).
 
 ```
 $ git clone git://github.com/kennethreitz/autoenv.git ~/.autoenv
 
 $ echo 'source ~/.autoenv/activate.sh' >> ~/.bashrc
 ```
+#### Part 2. Do this for every project.
 
-create .env file in the root directory of the project.
+1) create .env file in the root directory of the project.
 
 ```
 $ cd <path/to/project>
@@ -33,22 +36,23 @@ export VARIABLE_NAME="value"
 
 ```
 
-reload shell
+2) reload shell
 
 ```
  source ~/.bashrc
 ```
 
-you will see a message like
+3) type `y` when you  will see a message like:
 
 ```
 autoenv: This is the first time you are about to source /path/.env:
 
 autoenv: Are you sure you want to allow this? (y/N)
 ```
-type y
 
 ## More complex way using virtualenv and virtualenvwrapper
+
+#### Part 1. Only do this once.
 
 1) install [virtaulenv](https://github.com/pypa/virtualenv) and [virtualenvwrapper](https://bitbucket.org/dhellmann/virtualenvwrapper/)
 
@@ -84,8 +88,9 @@ reload shell
  source ~/.bashrc
 ```
 
+#### Part 2. Do this for every project.
 
-3) create a virtual environment
+1) create a virtual environment
 
 find the path to your python
 
@@ -107,7 +112,7 @@ You will be automatically switched into the virtual environment and your command
 (environment_name) $ 
 ```
 
-4) setup environmental variables
+2) setup environmental variables
 
 open the postactivate file.
 
@@ -120,6 +125,12 @@ Put environmental variables into the postactivate file, then save the file.
 ```
 export VARIABLE_NAME="value"
 
+```
+
+3) reload virtual environment
+
+```
+$ workon <environment_name>
 ```
 
 ## using virtualenvwrapper
