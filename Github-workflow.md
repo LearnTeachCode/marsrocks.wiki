@@ -28,7 +28,7 @@ git add <path/to/file>
 git commit -m 'your commit message'
 ```
 
-`git add .` is a shortcut to add all the changed files at once.
+If you don't want to type the name all the files, you can use `git add .` to add all the changed files at once.
 
 When you are done,  push your branch to github.
 
