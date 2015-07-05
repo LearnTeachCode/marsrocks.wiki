@@ -42,13 +42,20 @@ The next time you push this branch, you can just use `git push`.
 
 #### step 3
 
+We have [Travis CI](https://travis-ci.org) installed on this repo. Whenever you push something to the repo, Travis CI runs some tests to see if your changes broke something in the existing code base. The test can take a little while to run. If you code fails, fix the code, and push the fixes to github.
+
+Once your code passes, then make a pull request.
+
+#### step 4
+
 Make a pull request so that someone else can look over your code.
 
 [Instructions for pull request](https://help.github.com/articles/using-pull-requests/) We are using the 'Shared repository model'
 
 Post in slack so that people know your code needs to be reviewed. If a reviewer has some suggestions, make the changes on your local machine, commit, and push up the changes to github. Repeat the process of making changes and pushing the changes to github until a reviewer gives your code the thumbs up (:+1 :) :+1:   
 
-#### step 4
+
+#### step 5
 
 After your code is approved, merge your branch to the master branch.
 
@@ -129,6 +136,7 @@ git push
 ```
 
 e. you should see a green 'merge pull request' button. Follow the steps for option 1. 
+
 
 #### step 6
 
