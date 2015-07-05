@@ -1,4 +1,4 @@
-When developing and deploying a web app, different environments (local machine, live site) need different configurations (passwords, database names, etc). We can use environmental variables to setup the different environments.  Here are two options to set up environmental variables.
+When developing and deploying a web app, different environments (local machine, live site) need different configurations (passwords, database names, etc). We can use environmental variables to setup the different environments.  Here are two options to set up environmental variables: easy way with autoenv or harder way with virtualenvwrapper.
 
 You need to use a text editor to edit these files. In this demo, I'm using atom, but you can use any text editor.
 
