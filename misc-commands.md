@@ -1,8 +1,11 @@
+# run tests
 
 run tests
 ```
 python manage.py test
 ```
+
+# database migration
 
 create and seed  the database
 ```
