@@ -11,6 +11,16 @@ Whenever you work on something, create a new branch.
 
 In this demo, the branch is named 'add-home-page'
 
+First you need to switch to the master branch, then download the latest files from github.
+
+```
+git checkout master
+
+git pull origin master
+```
+
+Then you create a new branch. 
+
 ```
 git checkout -b add-home-page
 
