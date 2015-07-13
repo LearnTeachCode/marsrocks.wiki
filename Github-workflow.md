@@ -62,7 +62,7 @@ Make a pull request so that someone else can look over your code.
 
 [Instructions for pull request](https://help.github.com/articles/using-pull-requests/) We are using the 'Shared repository model'
 
-In the comments of your pull request, add mention someone and leave message about what you did. 
+In the comments of your pull request, add mention someone who you want to look at your code and leave message about what you did. 
 
 `@wykhuh I added a new page. Please review`.
 
