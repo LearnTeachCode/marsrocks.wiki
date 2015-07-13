@@ -62,7 +62,11 @@ Make a pull request so that someone else can look over your code.
 
 [Instructions for pull request](https://help.github.com/articles/using-pull-requests/) We are using the 'Shared repository model'
 
-Post in slack so that people know your code needs to be reviewed. If a reviewer has some suggestions, make the changes on your local machine, commit, and push up the changes to github. Repeat the process of making changes and pushing the changes to github until a reviewer gives your code the thumbs up (:+1 :) :+1:   
+In the comments of your pull request, add mention someone and leave message about what you did. 
+
+`@wykhuh I added a new page. Please review`.
+
+If a reviewer has some suggestions, make the changes on your local machine, commit, and push up the changes to github. Repeat the process of making changes and pushing the changes to github until a reviewer gives your code the thumbs up (:+1 :) :+1:   
 
 
 #### step 5
