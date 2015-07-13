@@ -26,7 +26,7 @@ git checkout -b add-home-page
 
 ```
 
-`git checkout -b` will create a new branch and switch to the new branch
+The command `git checkout -b` will create a new branch and switch to the new branch
 
 #### step 2
 
