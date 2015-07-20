@@ -12,7 +12,7 @@
 
 `git checkout -b <new-branch-name>` create new branch and switch to the new branch
 
-`git checkout -d <branch-name>` delete a branch branch
+`git checkout -D <branch-name>` delete a branch branch
 
 `git add <file-name or .>` add files
 
